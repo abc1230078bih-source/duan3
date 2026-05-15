@@ -1,0 +1,17 @@
+.khung {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(234, 24, 24, 0.862);
+  width: 750px;
+  height: 500px;
+  font-family: Arial;
+  margin: auto; /* 🔥 cái này mới là căn giữa */
+}
+.noidung {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}

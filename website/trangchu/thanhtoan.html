@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="thanhtoan.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<header>
+        <div class="logo">FIORELLO</div>
+        <nav>
+            <ul>
+                <li><a href="trangchu.html">Trang Chủ</a></li>
+                <li><a href="#">Hoa Chúc Mừng</a></li>
+                <li><a href="#">Hoa Khai Trương</a></li>
+                <li><a href="#">Hoa Tươi</a></li>
+                <li><a href="giohang.html">Giỏ Hàng</a></li>
+                <li style="color:pink";><i class="fa-solid fa-magnifying-glass"></i></li>
+                <li><input type="text" placeholder="Tìm kiếm sản phẩm">
+            </ul>
+        </nav>
+    </header>
+    <section class="hero-banner">
+    <div class="content">
+        <h1>Send <span>flowers</span> like you mean it.</h1>
+        <p>Where flowers are our inspiration to create lasting memories...</p>
+        
+    </div>
+    <div class="image-box">
+        <img src="https://img.freepik.com/premium-photo/beautiful-bouquet-purple-tulips-isolated-white_392895-61569.jpg?w=996" alt="Tulips">
+    </div>
+</section>
+<div class="container">
+<div class="trai">
+        <form class="checkout-form">
+            
+            <section class="form-group">
+                <h2 class="form-title">Thông tin người gửi</h2>
+                <hr class="divider">
+                <div class="form-row">
+                    <div class="input-box">
+                        <label><span>*</span> Họ tên</label>
+                        <input type="text" placeholder="Họ tên">
+                    </div>
+                    <div class="input-box">
+                        <label><span>*</span> Điện thoại</label>
+                        <input type="text" placeholder="Điện thoại">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-box full-width">
+                        <label><span>*</span> Email</label>
+                        <input type="email" placeholder="Email">
+                    </div>
+                </div>
+            </section>
+
+            <hr class="divider">
+
+            <section class="form-group">
+                <h2 class="form-title">Thông tin người nhận</h2>
+                <hr class="divider">
+                <div class="form-row">
+                    <div class="input-box">
+                        <label><span>*</span> Họ tên</label>
+                        <input type="text" placeholder="Họ tên">
+                    </div>
+                    <div class="input-box">
+                        <label><span>*</span> Điện thoại</label>
+                        <input type="text" placeholder="Điện thoại">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-box full-width">
+                        <label><span>*</span> Địa chỉ</label>
+                        <input type="text" placeholder="Địa chỉ">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-box">
+                        <label><span>*</span> Tỉnh, thành phố</label>
+                        <select>
+                            <option>TP.HCM - Nội thành</option>
+                            <option>Hà Nội</option>
+                        </select>
+                    </div>
+                    <div class="input-box">
+                        <label>Quận / Huyện</label>
+                        <select>
+                            <option>Quận 1</option>
+                            <option>Quận 2</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-box">
+                        <label><span>*</span> Ngày giao hàng</label>
+                        <input type="date" value="2026-05-14">
+                    </div>
+                    <div class="input-box">
+                        <label><span>*</span> Thời gian giao hàng</label>
+                        <select>
+                            <option>Từ 16:00 - 20:00</option>
+                            <option>Sáng 08:00 - 12:00</option>
+                             
+                        </select>
+                        <hr style="widht:100%"; class="divider">
+                        <button onclick="thanhtoan()">Xác Nhận Thanh Toán</button>
+                    </div>
+                </div>
+            </section>
+
+        </form>
+    </div>
+    
+<div class="phai">
+<h2> Chi Tiết Đơn Hàng</h2>
+<hr>
+<div id="cart"></div> 
+</div>
+</div>
+</div>
+
+
+
+<script src="trangchu.js"></script>
+
+</html>

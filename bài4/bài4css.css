@@ -1,0 +1,28 @@
+.huy {
+  display: flex;
+  width: 750px;
+  justify-content: center;
+  align-items: center;
+
+  margin: auto;
+  height: 500px;
+  background-image: url("https://khoinguonsangtao.vn/wp-content/uploads/2022/08/hinh-anh-nhieu-tien-200k-seri-dep.jpg"); /* em có thể đổi ảnh */
+  background-size: cover;
+}
+.huy1 {
+  background-color: #339999;
+
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+h1 {
+  text-align: center;
+  color: #008888;
+}
+p {
+  text-align: center;
+  color: #008888;
+}

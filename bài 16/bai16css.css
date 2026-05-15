@@ -1,0 +1,35 @@
+
+
+.container {
+  width: 550px;
+  margin: 20px auto;  /* 🔥 cái này mới là căn giữa */
+  display: flex;
+  
+  border: 1px solid black;
+}
+.trai {
+  border-right: 5px solid;
+  width: 50%;
+}
+.phai {
+ 
+  flex: 1;
+}
+.huy1 {
+  margin: left 10px;
+  background-color: aqua;
+  text-align: left;
+  color: white;
+}
+.huy {
+  margin: left 10px;
+  background-color: none;
+  color: aqua;
+  text-align: left;
+}
+
+li {
+  text-align: left;
+  text-decoration: underline;
+  color: blue;
+}

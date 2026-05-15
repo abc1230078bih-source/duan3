@@ -1,0 +1,168 @@
+.container{
+    display:flex;
+    height:500px;
+}
+.trai{
+    width: 60%;
+margin:10px 200px ;
+}
+.phai{
+      width: 40%;
+    margin:10px  ;
+}
+header {
+    font-family: Arial, sans-serif;
+  margin: 0;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 10%;
+  align-items: center;
+}
+nav ul {
+  display: flex;
+  text-decoration: none;
+  color: blue;
+  list-style: none;
+  font-size: 16px;
+}
+nav ul li {
+  margin-left: 40px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: rgb(217, 164, 173); /* Đổi màu ở đây là chắc chắn nhất */
+}
+.hero-banner {
+  display: flex;
+  background: white;
+  align-items: center;
+  padding: 100px;
+  height: 100px;
+  
+}
+.conten {
+  flex: 1;
+  padding-right: 20px;
+}
+.conten h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+}
+.conten h1 span {
+  color: red;
+}
+.image-box {
+  flex: 1;
+  text-align: right;
+  background: white;
+}
+.image-box img {
+  width: 330px;
+  object-fit: contain;
+  background: #dac4c4;
+}
+p {
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+.container {
+  display: flex;
+  border-radius: 20px;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.trai {
+    height:1000px;
+    flex:60%; /* Chỉ tập trung vào phần nhập bên trái */
+    background: #fff;
+    padding: 20px;
+}
+
+/* Tiêu đề các phần */
+.form-title {
+    font-size: 18px;
+    font-weight: normal;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Đường kẻ phân cách */
+.divider {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 25px 0;
+}
+
+/* Chia hàng cho các ô input */
+.form-row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 15px;
+}
+
+/* Định dạng từng khối input */
+.input-box {
+    flex: 1; /* Hai ô tự chia đều không gian */
+    display: flex;
+    flex-direction: column;
+}
+
+.input-box.full-width {
+    flex: none;
+    width: 100%;
+}
+
+/* Label (Chữ phía trên ô nhập) */
+.input-box label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+/* Dấu sao màu đỏ */
+.input-box label span {
+    color: #d9534f;
+}
+
+/* Ô nhập và Dropdown */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #555;
+    outline: none;
+    background-color: #fff;
+}
+
+/* Hiệu ứng khi click vào ô nhập */
+input:focus, select:focus {
+    border-color: #999;
+}
+
+/* Chỉnh riêng cho placeholder mờ đi chút */
+::placeholder {
+    color: #bbb;
+}
+
+/* Responsive cho mobile: Khi màn hình nhỏ, các ô sẽ xếp chồng lên nhau */
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+button{
+    background:pink;
+    padding: 10px;
+    display: block;
+    margin: 10px auto;
+    color:white;
+    border-radius: 10px;
+    border-color: white;
+}

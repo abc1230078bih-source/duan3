@@ -1,0 +1,30 @@
+body{
+    width: 1000px;
+    font-family: Arial;
+    margin: auto; /* 🔥 cái này mới là căn giữa */
+}
+header{
+   
+    color: green;
+    text-align: center;
+   
+}
+h2{
+    text-decoration: underline;
+    text-align: left;
+    color:blue;
+}
+h3{
+    text-align: center;
+    background-color: pink;
+    color:white;
+}
+.huy{
+    background-color: yellow;
+    text-align: center;
+}
+hr{
+    width:50%;
+    margin: auto;
+    border: 2px solid black;
+}

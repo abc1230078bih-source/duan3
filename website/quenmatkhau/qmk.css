@@ -1,0 +1,44 @@
+body{
+    font-family:'Times New Roman', Times, serif;
+    background-color:bisque;
+}
+.box{
+    width:500px;
+    height:400px;
+    margin:100px auto;
+    background:rgb(144, 213, 225);
+    padding:77px;
+    border-radius: 70px;
+    box-shadow: 0 0 10px gray;
+    color:antiquewhite
+}
+.form-control{
+    margin-bottom:200px;
+}
+.form-control input{
+    width:95%;
+    padding: 10px;
+    border-radius :20px;
+    border:1px solid #ccc;
+    height:30px;
+
+}
+.form-control input:focus{
+    border-color:#ef8fc5;
+    outline:none;
+}
+h2{
+    text-align:center;
+    margin-bottom: 20px;
+}
+button{
+    width:70%;
+    padding:10px;
+    background:#4facfe;
+    border:none;
+    color:white;
+    font-size:16px;
+    border-radius:20px;
+    display:block;
+    margin:auto;
+}

@@ -1,0 +1,23 @@
+.container{
+display:flex;
+width: 550px;
+margin:  auto; /* 🔥 cái này mới là căn giữa */
+}
+h1{
+    text-align: center;
+    color:green;
+}
+.huy{
+background-color:darkgray;
+
+}
+b{
+        text-decoration:underline;
+    text-align:left;
+    display: block
+
+}
+p{
+   display: block;
+   
+}
